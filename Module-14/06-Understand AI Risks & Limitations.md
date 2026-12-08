@@ -11,8 +11,6 @@ This module covers the common risks and limitations of AI systems in cybersecuri
 - [3. Missing Context](#3-missing-context)
 - [4. Data Privacy Concerns](#4-data-privacy-concerns)
 - [5. Human Validation Requirements](#5-human-validation-requirements)
-- [Quick Revision Notes](#quick-revision-notes)
-- [Interview One-Liners](#interview-one-liners)
 
 ---
 
