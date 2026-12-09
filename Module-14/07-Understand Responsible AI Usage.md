@@ -6,11 +6,11 @@ This module covers the principles and practices for using AI safely, securely, e
 
 ## 📚 Contents
 
-- #1-security-governance
-- #2-data-handling-practices
-- #3-trust-boundaries
-- #4-validation-workflows
-- #5-compliance-awareness
+- [1. Security Governance](#1-security-governance)
+- [2. Data Handling Practices](#2-data-handling-practices)
+- [3. Trust Boundaries](#3-trust-boundaries)
+- [4. Validation Workflows](#4-validation-workflows)
+- [5. Compliance Awareness](#5-compliance-awareness)
 
 
 ---
