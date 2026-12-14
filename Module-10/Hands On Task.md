@@ -2,12 +2,12 @@
 
 ## Contents
 
-* [Project Goal]
-* [1. Analyze Authentication Logs]
-* [2. Review Access Control Scenarios]
-* [3. Investigate Suspicious Login Activities]
-* [4. Assess Identity Risks]
-* [5. Create IAM Security Reports]
+Project Goal
+  1. Analyze Authentication Logs
+  2. Review Access Control Scenarios
+  3. Investigate Suspicious Login Activities
+  4. Assess Identity Risks
+  5. Create IAM Security Reports
 
 
 ---
@@ -39,7 +39,7 @@ Important Windows Event IDs include:
 | 4732 | Member added to a local security group |
 | 4756 | Member added to a universal security group |
 
-Review whether account creation and permission changes are authorized.
+.
 
 
 ## IAM Authentication Log Analysis Report
