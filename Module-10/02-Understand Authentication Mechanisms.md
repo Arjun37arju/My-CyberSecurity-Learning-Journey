@@ -146,4 +146,4 @@ Authentication requirements change dynamically based on the level of risk.
 
 ### Zero Trust Security Model
 Principles:
-- Never trust, always 
+- Never trust, always verify
