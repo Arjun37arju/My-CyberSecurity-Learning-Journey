@@ -18,6 +18,8 @@ This repository documents my cybersecurity learning journey at Brototype through
 | 09 |  [Cloud Fundamentals & Security](./Module-09/) |
 | 10 | [Identity, Access Management & Active Directory](./Module-10/) |
 | 11 | [Secure Software Development Lifecycle & DevSecOps](./Module-11/) |
+| 12 & 13 | [Project Planing And Implementation ](./Module-12&13/) |
+| 14 | [Security Copilots, LLMs & AI-Augmented SOC Workflows](./Module-14/) |
 
 ---
 
@@ -34,6 +36,7 @@ This repository documents my cybersecurity learning journey at Brototype through
 - Identity and Access Management (IAM)
 - Active Directory
 - Secure Software Development Lifecycle & DevSecOps
+- Security Copilots, LLMs & AI-Augmented SOC Workflows
 
 ---
 
